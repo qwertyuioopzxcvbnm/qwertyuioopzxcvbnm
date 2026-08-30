@@ -138,6 +138,10 @@ AI Internship (Robotic Surgical Systems)
 
 [![GitHub](https://img.shields.io/badge/Follow_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/qwertyuioopzxcvbnm)
 
+[![Linkendin](https://www.linkedin.com/in/avyagrawal/edit/intro/)
+
+[!Portfolio](https://www.avyaktagrawal.com)
+
 <img src="https://komarev.com/ghpvc/?username=qwertyuioopzxcvbnm&style=for-the-badge&color=58A6FF" alt="Profile Views" />
 
 </div>
