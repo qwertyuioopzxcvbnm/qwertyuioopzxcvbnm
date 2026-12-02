@@ -1,14 +1,3 @@
-<div align="center">
-
-## Play My Gravity Simulator!
-
-[![Play Gravity Simulator](https://img.shields.io/badge/▶_PLAY_NOW-Gravity_Simulator-FF6B6B?style=for-the-badge&logo=rocket&logoColor=white)](https://qwertyuioopzxcvbnm.github.io/gravity-simulator/)
-
-<a href="https://qwertyuioopzxcvbnm.github.io/gravity-simulator/">
-  <img src="https://img.shields.io/badge/Click_to_Play-Interactive_Physics_Simulation-58A6FF?style=flat-square" alt="Gravity Simulator"/>
-</a>
-
----
 
 # Hey there! I'm Avy Agrawal
 
